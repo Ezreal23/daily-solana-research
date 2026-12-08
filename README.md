@@ -8,9 +8,9 @@ Entry for the make.fun bounty **The Daily Solana Research Formula** ($2; 1st $0.
 
 ## The formula
 
-> DAILY 06:00 UTC; re-run on any 10% 1h SOL move. 1) Pull: Birdeye price+volume, Helius on-chain (new pairs, whale txns), LunarCrush sentiment. 2) Score (rules engine): SOL ±5% 24h; volume 2x 7d avg; new-pair liquidity >$100k; whale txn >$500k. 3) Alert: Telegram if 2+ signals; max 1 alert/token/6h; silence <2 signals; after each alert append a 3-line brief (signal, size, source) to the daily log. 4) Log all checks to SQLite. 5) Ops: cache 60s, batch calls, $5/day cost cap; retry 3x backoff; feed down >30min → page owner, keep last-good data.
+> DAILY 06:00 UTC; re-run on any 10% 1h SOL move. 1) Pull: Birdeye price+volume, Helius on-chain (new pairs, whale txns), LunarCrush sentiment. 2) Score (rules engine): SOL ±5% 24h; volume 2x 7d avg; new-pair liquidity >$100k; whale txn >$500k; sentiment >2σ. 3) Alert: Telegram if 2+ signals; max 1 alert/token/6h; silence <2 signals; after each alert append a 3-line brief (signal, size, source) to the daily log. 4) Log all checks to SQLite. 5) Ops: cache 60s, batch calls, $5/day cost cap; retry 3x backoff; feed down >30min → page owner, keep last-good data.
 
-546 characters, one text, written by `main.py` (Python 3.13, standard library only) to `/output/entry.txt`, byte-identical on repeated runs.
+561 characters, one text, written by `main.py` (Python 3.13, standard library only) to `/output/entry.txt`, byte-identical on repeated runs.
 
 ## Why this formula
 
